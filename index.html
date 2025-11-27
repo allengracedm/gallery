@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Masayang Alaala</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Annie+Use+Your+Telescope&family=Architects+Daughter" rel="stylesheet">
+
+    <style>
+      .hero-container {
+        position: relative;
+        width: 100%;
+        height: 100vh;
+        overflow: hidden;
+      }
+
+      .hero-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+      }
+
+      .hero-overlay {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.5);
+      }
+
+      .hero-content {
+        position: absolute;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+
+      .hero-title {
+        font-family: "Agbalumo";
+        font-weight: bold;
+      }
+
+      .hero-message {
+        font-family: "Annie Use Your Telescope";
+        font-size: 1.6rem;
+      }
+
+      .btn{
+        font-family: "Architects Daughter";
+        display: inline-block;
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="hero-container">
+      <img src="images/bg.jpg" alt="Childhood Image" />
+
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <div class="hero-title display-1 mt-5">Masayang Alaala</div>
+        <p class="hero-message my-3 py-3">
+          Those early mornings with cartoons. Those long afternoons spent
+          outside playing until the sun disappeared. Those sari-sari store
+          snacks and your mom calling you home. Just a little peek back into the
+          childhood we all miss.
+        </p>
+
+        <a href="gallery.html" class="btn btn-outline-light btn-lg mt-3">Start Remembering</a>
+      </div>
+    </div>
+
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Masayang Alaala</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link href="https://fonts.googleapis.com/css2?family=Black+And+White+Picture&family=Caveat+Brush" rel="stylesheet">
+
+  <style>
+    body {
+      background: linear-gradient(135deg, #a0522d, #d2b48c, #8b4513); 
+      min-height: 100vh;
+    }
+
+    .gallery-img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .category-title {
+      margin: 50px 0 20px 0;
+      text-align: center;
+      color: #fff8dc;
+      text-shadow: 2px 2px 4px #5a2e0b;
+      font-family: "Caveat Brush";  
+    }
+
+    .card {
+      background-color: rgba(255, 248, 220, 0.9);
+    }
+
+     #text {
+         background: linear-gradient(135deg, #f5deb3, #d2b48c);
+         border-radius: 10px;
+         box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.3);
+         font-family: "Black And White Picture";
+      }
+
+      .btn {
+        position: fixed; 
+        top: 20px; 
+        right: 20px; 
+        z-index: 1000;
+      }
+
+  </style>
+</head>
+
+<body>
+  <a href="index.html" class="btn btn-dark shadow-sm"
+    style="position: fixed; top: 20px; right: 20px; z-index: 1000;">
+    Back to Home
+  </a>
+
+  <div class="container mt-5 mb-5">
+    <div class="row">
+      <div class="col">
+        <div id="text" class="display-1 text-center p-5 text-dark">
+          Litrato ng mga Alaala
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="container" id="gallery-container">
+  </div>
+
+  <script src="data.js"></script>
+  <script>
+    var galleryContainer = document.getElementById("gallery-container");
+
+    var categories = [
+      { name: "Shows", items: shows },
+      { name: "Snacks", items: snacks },
+      { name: "Games", items: games }
+    ];
+
+    categories.forEach(function(category) {
+      galleryContainer.innerHTML += `<div class="category-title display-3">` + category.name + `</div>`;
+
+   
+      galleryContainer.innerHTML += `<div class="row" id="row-` + category.name + `"></div>`;
+      var containerRow = document.getElementById("row-" + category.name);
+
+      
+      for (var i = 0; i < category.items.length; i++) {
+        containerRow.innerHTML += `
+          <div class="col-6 col-md-4 col-lg-3">
+            <div class="card my-3 shadow-sm">
+              <img src="` + category.items[i].picture + `" class="card-img-top gallery-img">
+              <div class="card-body">
+                <h5 class="card-title">` + category.items[i].title + `</h5>
+                <p class="card-text">` + category.items[i].description + `</p>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+    });
+  </script>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
